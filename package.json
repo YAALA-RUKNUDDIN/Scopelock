@@ -1,0 +1,15 @@
+{
+  "name": "scopelock",
+  "version": "1.0.0",
+  "description": "ScopeLock — B2B SaaS platform for SOW risk auditing, change-order management, and signed client approval portals",
+  "type": "module",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js",
+    "test": "node --test test/api.test.js"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
